@@ -18,19 +18,6 @@ My solutions for [Advent of Code 2026](https://adventofcode.com) written in Pyth
 | 10 | Day 10 | | |
 | 11 | Day 11 | | |
 | 12 | Day 12 | | |
-| 13 | Day 13 | | |
-| 14 | Day 14 | | |
-| 15 | Day 15 | | |
-| 16 | Day 16 | | |
-| 17 | Day 17 | | |
-| 18 | Day 18 | | |
-| 19 | Day 19 | | |
-| 20 | Day 20 | | |
-| 21 | Day 21 | | |
-| 22 | Day 22 | | |
-| 23 | Day 23 | | |
-| 24 | Day 24 | | |
-| 25 | Day 25 | | |
 
 ## 🚀 How to Run
 
