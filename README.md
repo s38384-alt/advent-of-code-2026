@@ -23,7 +23,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com) written in Pyth
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/s38384-alt/advent-of-code-2026.git
    cd advent-of-code-2026
    ```
 2. Add your personal puzzle input to an `input.txt` file in the root directory.
