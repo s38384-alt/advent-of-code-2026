@@ -2,9 +2,7 @@ import math
 from collections import Counter
 
 with open("input.txt") as f:
-    text = f.read()
-
-numbers = [int(line) for line in text.splitlines() if line]
+    numbers = [int(line) for line in f if line]
 
 counts = Counter(numbers)
 sorted_numbers = [num for num, _ in counts.most_common()]
