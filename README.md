@@ -7,7 +7,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in
 | Day | Title / File | Part 1 | Part 2 |
 | :---: | :--- | :---: | :---: |
 | 01 | [Day 1](1.py) | ⭐ | ⭐ |
-| 02 | Day 2 | | |
+| 02 | [Day 2](2.py) | ⭐ | ⭐ |
 | 03 | Day 3 | | |
 | 04 | Day 4 | | |
 | 05 | Day 5 | | |
@@ -27,7 +27,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in
    cd advent-of-code-2026
    ```
 2. Add your personal puzzle input to an `input.txt` file in the root directory.
-3. Run a specific day's solution:
+3. Run a specific day's solution, for example:
    ```bash
    python 1.py
    ```
