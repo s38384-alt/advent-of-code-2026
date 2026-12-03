@@ -8,7 +8,7 @@ My solutions for [Advent of Code 2026](https://adventofcode.com/2026) written in
 | :---: | :--- | :---: | :---: |
 | 01 | [Day 1](1.py) | ⭐ | ⭐ |
 | 02 | [Day 2](2.py) | ⭐ | ⭐ |
-| 03 | Day 3 | | |
+| 02 | [Day 3](3.py) | ⭐ | ⭐ |
 | 04 | Day 4 | | |
 | 05 | Day 5 | | |
 | 06 | Day 6 | | |
